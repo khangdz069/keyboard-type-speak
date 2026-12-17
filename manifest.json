@@ -1,0 +1,43 @@
+{
+  "manifest_version": 3,
+  "name": "Monkeytype Speak",
+  "version": "0.1.0",
+  "description": "Đọc to từ tiếng Anh vừa gõ xong trên Monkeytype và 10FastFingers bằng giọng đọc AI tích hợp sẵn.",
+  "permissions": [
+    "tts",
+    "storage"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://monkeytype.com/*",
+        "https://10fastfingers.com/*",
+        "https://www.10fastfingers.com/*"
+      ],
+      "js": [
+        "audio-list.js",
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "audio/*"
+      ],
+      "matches": [
+        "https://monkeytype.com/*",
+        "https://10fastfingers.com/*",
+        "https://www.10fastfingers.com/*"
+      ]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Monkeytype Speak"
+  }
+}
