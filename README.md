@@ -25,7 +25,7 @@ A lightweight Chrome Extension (Manifest V3) that pronounces each English word r
 ## Architecture
 
 ```text
-monkeytype-speak/
+keyboard-type-speak/
 ├── manifest.json     # MV3 configuration, permissions (tts, storage), host & resource scopes
 ├── content.js        # Keystroke capture, site DOM adapters, Blob URL preloader & audio player
 ├── audio-list.js     # Lookup Set of the 5,002 bundled offline words
@@ -41,11 +41,11 @@ monkeytype-speak/
 
 1. Clone or download this repository:
    ```bash
-   git clone https://github.com/<your-username>/monkeytype-speak.git
+   git clone https://github.com/khangdz069/keyboard-type-speak.git
    ```
 2. Open Chrome and navigate to `chrome://extensions/`.
 3. Enable **Developer mode** (top-right toggle).
-4. Click **Load unpacked** and select the `monkeytype-speak` folder.
+4. Click **Load unpacked** and select the `keyboard-type-speak` folder.
 5. Open [Monkeytype](https://monkeytype.com/) or [10FastFingers](https://10fastfingers.com/), click the extension icon to adjust speed or test audio, and start typing.
 
 ---
